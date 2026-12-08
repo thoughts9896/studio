@@ -94,6 +94,52 @@ export default function Services() {
         </div>
       </section>
 
+      <section id="showcase" className="pt-20 md:pt-28">
+        <div className="wrap">
+          <SectionHead
+            eyebrow="Website showcase"
+            title="JD & Dark: a vintage garage, brought back to life on scroll."
+            lede="A concept site we designed and built to show what a small business website can feel like. As you scroll, a rusty 1950s sedan is restored in place, frame by frame."
+          />
+          <Reveal className="mt-10">
+            <a
+              href="https://jd-and-dark.narwalnitesh51.workers.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block overflow-hidden rounded-[24px] border border-line bg-ink"
+            >
+              <img
+                src="/work/jd-and-dark-1280.webp"
+                srcSet="/work/jd-and-dark-640.webp 640w, /work/jd-and-dark-1280.webp 1280w"
+                sizes="(min-width: 1200px) 1100px, 92vw"
+                width={1280}
+                height={720}
+                loading="lazy"
+                decoding="async"
+                alt="JD & Dark hero, mid-scroll: a glowing line sweeps across a rusty 1950s sedan in a dark brick garage, turning it glossy black"
+                className="block h-auto w-full transition-transform duration-700 group-hover:scale-[1.02]"
+              />
+            </a>
+          </Reveal>
+          <div className="mt-8 grid gap-6 md:grid-cols-[1.4fr_1fr] md:gap-12">
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {[
+                'Scroll-driven hero: 190 video frames drawn to a canvas',
+                'Smooth on budget phones, with a lighter frame set',
+                'Online booking with calendar and time slots',
+                'Built with React, Framer Motion and Lenis',
+              ].map((pt, i) => (
+                <Reveal as="li" key={pt} delay={i * 50} className="rounded-2xl bg-sand px-5 py-4 text-[0.98rem] leading-snug">{pt}</Reveal>
+              ))}
+            </ul>
+            <Reveal delay={120} className="flex flex-col justify-between gap-6">
+              <p className="text-ink-2 leading-relaxed">JD &amp; Dark is a fictional garage, and the hero video is AI-generated. The code, motion and booking flow are ours.</p>
+              <ArrowLink to="https://jd-and-dark.narwalnitesh51.workers.dev/">Open the live site</ArrowLink>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
       <section className="pt-20 md:pt-28">
         <div className="wrap">
           <SectionHead eyebrow="How we work" title="Clear steps. No surprises." />

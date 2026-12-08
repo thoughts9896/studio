@@ -24,7 +24,7 @@ Everything here is marked `TODO` in the code. Nothing on the site is invented: n
 ## Noticed, outside this repo
 
 - **erp.stdn.in login page**: the left panel shows "500+ Active Students · 98% Collection Rate", and the form shows a "Demo credentials" box (admin / parent emails and passwords). Check whether these are still shown in production.
-- Old site content (the "Studio." name, projects JD & Dark, SPS Naguran, Research AI) was removed. Send the links if you want any of those builds listed on /services.
+- Old site content (the "Studio." name, projects SPS Naguran, Research AI) was removed. Send the links if you want any of those builds listed on /services. JD & Dark is back on /services#showcase as a concept build (Dec 2026).
 
 ## Mobile layer (phones under 768px)
 
